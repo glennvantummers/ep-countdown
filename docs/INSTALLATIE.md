@@ -4,7 +4,7 @@ Alles gebeurt in de webbrowser op github.com. Je hoeft niets te installeren.
 
 ## 1. Inloggen
 
-Log in op [github.com](https://github.com) met het account **EPTummers**
+Log in op [github.com](https://github.com) met het account **glennvantummers**
 (hetzelfde account als voor de webshop).
 
 ## 2. Repository aanmaken
@@ -49,8 +49,8 @@ Daarna draait de workflow vanzelf, ongeveer elke 5 minuten.
 
 Open in je browser (vervang `ep-countdown` als je een andere naam koos):
 
-- Overzicht: `https://eptummers.github.io/ep-countdown/`
-- GIF: `https://eptummers.github.io/ep-countdown/tv-inruilactie/countdown.gif`
+- Overzicht: `https://glennvantummers.github.io/ep-countdown/`
+- GIF: `https://glennvantummers.github.io/ep-countdown/tv-inruilactie/countdown.gif`
 
 ## 7. In Ternair plaatsen
 

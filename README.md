@@ -12,7 +12,7 @@ Er is geen PHP en geen eigen server nodig.
    met vier vakken: DAGEN | UREN | MINUTEN | SECONDEN.
 3. Na de einddatum toont de GIF de eindmelding.
 4. De GIF's worden gepubliceerd op GitHub Pages:
-   `https://eptummers.github.io/<repository>/<slug>/countdown.gif`
+   `https://glennvantummers.github.io/<repository>/<slug>/countdown.gif`
 
 De GIF speelt één keer af en blijft dan op het laatste frame staan.
 Outlook voor Windows (desktop) toont alleen het eerste frame. Dat is een geldige stand van de countdown.
